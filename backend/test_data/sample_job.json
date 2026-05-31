@@ -1,0 +1,23 @@
+{
+  "title": "Senior Software Engineer",
+  "company": "Tech Innovations Inc",
+  "responsibilities": [
+    "Design and implement scalable backend systems",
+    "Lead technical architecture decisions",
+    "Mentor junior developers",
+    "Collaborate with cross-functional teams"
+  ],
+  "required_qualifications": [
+    "5+ years of software development experience",
+    "Strong proficiency in Python and modern frameworks",
+    "Experience with cloud platforms (AWS, GCP, or Azure)",
+    "Excellent problem-solving and communication skills"
+  ],
+  "preferred_qualifications": [
+    "Experience with microservices architecture",
+    "Knowledge of containerization (Docker, Kubernetes)",
+    "Contributions to open-source projects",
+    "Experience with AI/ML technologies"
+  ],
+  "raw_text": "Senior Software Engineer at Tech Innovations Inc..."
+}

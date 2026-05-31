@@ -1,0 +1,84 @@
+% LaTeX CV Template for AI CV Builder
+% ATS-friendly single-column layout
+% Uses only standard LaTeX packages
+
+\documentclass[11pt,a4paper]{article}
+
+% Standard packages only
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+% Page setup
+\geometry{margin=1in}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist{nosep, leftmargin=*}
+
+% Hyperref setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% Custom section formatting
+\newcommand{\cvsection}[1]{%
+    \vspace{8pt}%
+    {\large\bfseries #1}%
+    \vspace{4pt}%
+    \hrule%
+    \vspace{4pt}%
+}
+
+% Job entry formatting
+\newcommand{\cvjob}[4]{%
+    \textbf{#1} \hfill #2 \\
+    \textit{#3} \hfill \textit{#4}
+    \vspace{2pt}
+}
+
+% Education entry formatting
+\newcommand{\cveducation}[4]{%
+    \textbf{#1} \hfill #2 \\
+    #3 \hfill #4
+    \vspace{2pt}
+}
+
+\begin{document}
+
+% Contact Information
+\begin{center}
+    {\LARGE\bfseries {{NAME}}} \\
+    \vspace{4pt}
+    {{EMAIL}} $|$ {{PHONE}} $|$ {{LOCATION}} \\
+    {{LINKEDIN}} $|$ {{GITHUB}}
+\end{center}
+
+\vspace{8pt}
+
+% Professional Summary
+\cvsection{Professional Summary}
+{{SUMMARY}}
+
+% Work Experience
+\cvsection{Work Experience}
+{{WORK_EXPERIENCE}}
+
+% Education
+\cvsection{Education}
+{{EDUCATION}}
+
+% Skills
+\cvsection{Skills}
+{{SKILLS}}
+
+% Optional: Certifications
+{{CERTIFICATIONS}}
+
+% Optional: Projects
+{{PROJECTS}}
+
+\end{document}

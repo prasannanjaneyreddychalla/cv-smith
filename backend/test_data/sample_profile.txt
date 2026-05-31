@@ -1,0 +1,28 @@
+John Doe
+Senior Software Engineer
+Email: john.doe@example.com
+Phone: (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 7+ years of expertise in building scalable 
+backend systems and leading technical teams.
+
+WORK EXPERIENCE
+
+Senior Software Engineer | ABC Tech Solutions | 2020 - Present
+- Architected microservices platform serving 1M+ daily users
+- Led team of 5 engineers in developing cloud-native applications on AWS
+- Reduced system latency by 40% through performance optimization
+
+Software Engineer | XYZ Startup | 2018 - 2020
+- Built RESTful APIs using Python/Django for e-commerce platform
+- Implemented CI/CD pipelines reducing deployment time by 60%
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2012 - 2016
+
+SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Go, SQL
+Frameworks: Django, FastAPI, Flask, React
+Cloud & DevOps: AWS, Docker, Kubernetes

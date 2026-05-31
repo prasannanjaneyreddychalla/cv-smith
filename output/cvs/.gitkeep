@@ -1,0 +1,2 @@
+# Output directory for permanent CV storage
+# Generated CVs will be archived here with naming pattern: {company}_{job-title}_{date}.tex

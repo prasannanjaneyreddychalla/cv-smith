@@ -1,0 +1,86 @@
+{
+  "large_file_tests": [
+    {
+      "name": "Small file",
+      "size_mb": 0.5,
+      "actual_size": 524288,
+      "creation_time": 0.0023393630981445312,
+      "parse_time": 0.0026013851165771484,
+      "is_valid": true,
+      "error": null
+    },
+    {
+      "name": "Medium file",
+      "size_mb": 2.0,
+      "actual_size": 2097152,
+      "creation_time": 0.03104400634765625,
+      "parse_time": 0.0005352497100830078,
+      "is_valid": true,
+      "error": null
+    },
+    {
+      "name": "Large file",
+      "size_mb": 5.0,
+      "actual_size": 5242880,
+      "creation_time": 0.3724222183227539,
+      "parse_time": 0.003547191619873047,
+      "is_valid": true,
+      "error": null
+    },
+    {
+      "name": "Near limit",
+      "size_mb": 9.5,
+      "actual_size": 9961472,
+      "creation_time": 1.6308355331420898,
+      "parse_time": 0.0074841976165771484,
+      "is_valid": true,
+      "error": null
+    },
+    {
+      "name": "At limit",
+      "size_mb": 10.0,
+      "actual_size": 10485760,
+      "creation_time": 1.172379970550537,
+      "parse_time": 0.00602412223815918,
+      "is_valid": true,
+      "error": null
+    },
+    {
+      "name": "Over limit",
+      "size_mb": 10.5,
+      "actual_size": 11010048,
+      "creation_time": 1.3092036247253418,
+      "parse_time": null,
+      "is_valid": false,
+      "error": "File test_performance_data/profile_10.5mb.txt exceeds 10 MB size limit (10.5 MB)"
+    }
+  ],
+  "complex_job_tests": [
+    {
+      "title": "Principal Software Engineer - Distributed Systems",
+      "total_items": 30,
+      "total_size": 2919,
+      "processing_time": 4.3392181396484375e-05
+    }
+  ],
+  "workflow_timing": {
+    "config_load": 4.935264587402344e-05,
+    "session_init": 8.0108642578125e-05,
+    "profile_parse": 0.0005152225494384766,
+    "cv_generation": "skipped"
+  },
+  "validation_tests": [
+    {
+      "type": "url_validation",
+      "count": 5,
+      "total_time": 0.0002682209014892578,
+      "avg_time": 5.364418029785156e-05
+    },
+    {
+      "type": "format_validation",
+      "count": 5,
+      "total_time": 8.106231689453125e-06,
+      "avg_time": 1.621246337890625e-06
+    }
+  ]
+}

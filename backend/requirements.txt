@@ -1,0 +1,37 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# LangChain core and orchestration (let pip resolve compatible versions)
+langchain
+langchain-core
+langchain-community
+
+# AI provider integrations
+langchain-openai
+langchain-anthropic
+langchain-ollama
+
+# Web scraping
+playwright==1.41.0
+
+# Git operations
+gitpython==3.1.41
+
+# File parsing
+pypdf2==3.0.1
+pdfplumber==0.10.3
+
+# Configuration and environment
+python-dotenv==1.0.0
+
+# Data validation
+pydantic>=2.0,<3.0
+pydantic-settings>=2.0,<3.0
+
+# HTTP client
+httpx>=0.26.0
+
+# LangSmith (optional, for tracing)
+langsmith
